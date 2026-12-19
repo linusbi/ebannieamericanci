@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Test · 151–300</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e4e1da;--acc:#2f5bea;--accs:#e8eefe;--ok:#1f9d55;--oks:#e3f6ea;--bad:#d64541;--bads:#fbe7e6;--warn:#c98a00}
+@media(prefers-color-scheme:dark){:root{--bg:#121214;--card:#1c1c20;--ink:#ececf0;--mute:#9a9aa3;--line:#2e2e34;--acc:#7c9bff;--accs:#232a44;--ok:#4cc77f;--oks:#173324;--bad:#ff6b66;--bads:#3a1b1b}}
+:root.dark{--bg:#121214;--card:#1c1c20;--ink:#ececf0;--mute:#9a9aa3;--line:#2e2e34;--acc:#7c9bff;--accs:#232a44;--ok:#4cc77f;--oks:#173324;--bad:#ff6b66;--bads:#3a1b1b}
+:root.light{--bg:#f6f4ef;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e4e1da;--acc:#2f5bea;--accs:#e8eefe;--ok:#1f9d55;--oks:#e3f6ea;--bad:#d64541;--bads:#fbe7e6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 80px}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+header h1{font-size:20px;margin:0;cursor:pointer}
+header h1 small{display:block;font-size:12px;font-weight:400;color:var(--mute)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.tab{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer;font-size:14px}
+.tab.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:14px}
+.btn{border:0;background:var(--acc);color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;font-weight:600;cursor:pointer}
+.btn.sec{background:var(--accs);color:var(--acc)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn:disabled{opacity:.4;cursor:default}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row.sp{justify-content:space-between}
+label.opt{display:flex;align-items:center;gap:8px;font-size:15px;margin:6px 0;cursor:pointer}
+select{padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15px}
+.mute{color:var(--mute);font-size:14px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:14px;color:var(--mute)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink);font-size:16px}
+.timer.low{color:var(--bad)}
+.bar{height:6px;background:var(--line);border-radius:4px;overflow:hidden;margin-bottom:16px}
+.bar i{display:block;height:100%;background:var(--acc);transition:width .2s}
+.qn{font-size:13px;color:var(--mute);margin-bottom:6px}
+.qt{font-size:19px;font-weight:600;margin:0 0 16px}
+.ans{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:13px 14px;margin-bottom:9px;font-size:16px;cursor:pointer}
+.ans b{flex:0 0 26px;height:26px;border-radius:50%;background:var(--accs);color:var(--acc);display:grid;place-items:center;font-size:13px}
+.ans:hover{border-color:var(--acc)}
+.ans.sel{border-color:var(--acc);background:var(--accs)}
+.ans.ok{border-color:var(--ok);background:var(--oks)}
+.ans.ok b{background:var(--ok);color:#fff}
+.ans.bad{border-color:var(--bad);background:var(--bads)}
+.ans.bad b{background:var(--bad);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin-top:14px}
+.grid button{height:36px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:13px;cursor:pointer}
+.grid button.done{background:var(--accs);border-color:var(--acc);color:var(--acc)}
+.grid button.cur{outline:2px solid var(--acc)}
+.grid button.g-ok{background:var(--oks);border-color:var(--ok);color:var(--ok)}
+.grid button.g-bad{background:var(--bads);border-color:var(--bad);color:var(--bad)}
+.big{font-size:44px;font-weight:800;margin:4px 0}
+.grade{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:700;font-size:14px}
+.rv{border-top:1px solid var(--line);padding:14px 0}
+.rv:first-child{border-top:0}
+.rv .a{font-size:15px;margin-top:4px}
+.okt{color:var(--ok);font-weight:600}.badt{color:var(--bad);text-decoration:line-through}
+input.search{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px;margin-bottom:12px}
+.li{border-bottom:1px solid var(--line);padding:12px 0}
+.li:last-child{border-bottom:0}
+.li .q{font-weight:600}
+.li .r{margin-top:4px;color:var(--ok);font-weight:600}
+.li .r.hid{color:transparent;background:var(--line);border-radius:6px;cursor:pointer;user-select:none;display:inline-block;padding:0 8px}
+.li .o{font-size:14px;color:var(--mute)}
+.fb{margin:6px 0 0;font-weight:600}
+.nav{display:flex;gap:10px;margin-top:16px}
+.nav .btn{flex:1}
+.hide{display:none}
+.kbd{font-size:12px;color:var(--mute);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1 onclick="go('home')">English Test<small>Вопросы 151–300 · БТЗ и БЭВ 2026–2027</small></h1>
+  <button class="btn ghost" id="themeBtn" title="Тема" style="padding:8px 12px">◐</button>
+</header>
+<div class="tabs" id="tabs">
+  <button class="tab" data-v="home">Экзамен</button>
+  <button class="tab" data-v="list">Все вопросы</button>
+  <button class="tab" data-v="mist">Ошибки <span id="mc"></span></button>
+</div>
+<div id="view"></div>
+</div>
+<script>
+const Q=[{"n": 151, "q": "It's obvious he's only interested in _____ money", "o": ["making", "make", "have make", "to make"]}, {"n": 152, "q": "Match the definition with their correct adjective: to be able to talk to people easily and share information", "o": ["communicative", "experienced", "self-motivated", "hardworking"]}, {"n": 153, "q": "'Peter will be back soon,' Tom said. Tom said that Peter _____ back soon", "o": ["would be", "will been", "being", "is being"]}, {"n": 154, "q": "Macaulay Culkin _____ 4.5 million dollars for his role in Home Alone in 1990. This was a record for a child at that time", "o": ["was paid", "will be paid", "be paid", "pay"]}, {"n": 155, "q": "Fear of black cats comes from _____", "o": ["a belief that cats are evil", "a belief cats lived in Great wall of China in Egypt", "cats will come from Egypt", "Norse Mythology about lions"]}, {"n": 156, "q": "What is the \"spare time\"?", "o": ["free time", "waste time", "funny time", "entertaining time"]}, {"n": 157, "q": "A person who has a sedentary lifestyle with no or irregular physical activity", "o": ["couch potato", "chair man", "couch apple", "sofa tomato"]}, {"n": 158, "q": "She's wearing an _____ flowery silk dress", "o": ["elegant", "beautiful", "smart", "nylon"]}, {"n": 159, "q": "Choose the right synonym to the word \"ridiculous\"", "o": ["absurd", "comfortable", "smart", "great"]}, {"n": 160, "q": "A: What kind of food is this? B: I'm not sure. It _____ be Thai or Indonesian, I think", "o": ["must", "to can't", "to mustn't", "couldn't"]}, {"n": 161, "q": "The film _____ in New York", "o": ["is set", "set", "is setting", "seted"]}, {"n": 162, "q": "She _____ be out. The house is dark and her car's not there", "o": ["must", "might", "ought to", "can"]}, {"n": 163, "q": "Parts of the Harry Potter films _____ in an Oxford college", "o": ["were filmed", "are filmed", "filmed", "were filming"]}, {"n": 164, "q": "I'm sorry but all the tickets have _____ sold", "o": ["been", "be", "being", "was been"]}, {"n": 165, "q": "He _____ happy. He didn't get the job he wanted", "o": ["can't be", "can be", "must be", "can't to be"]}, {"n": 166, "q": "The film will _____ made in Britain", "o": ["be", "been", "have", "has"]}, {"n": 167, "q": "I _____ study history at university if I get good exam results", "o": ["will", "would", "would not", "have"]}, {"n": 168, "q": "Do you really think you _____ happier if you had more money?", "o": ["would be", "will be", "would have", "have been"]}, {"n": 169, "q": "The test _____ start until everybody is quiet", "o": ["won't", "will be", "would", "couldn't"]}, {"n": 170, "q": "Could you phone Adriana before you _____ to lunch, please?", "o": ["go", "will go", "went", "gone"]}, {"n": 171, "q": "If we _____ a lot of money, we'd buy a house in the country", "o": ["had", "have", "will have", "would have"]}, {"n": 172, "q": "The opposite of talkative", "o": ["quiet", "impatient", "sociable", "competitive"]}, {"n": 173, "q": "The opposite of honest", "o": ["dishonest", "kind", "patient", "shy"]}, {"n": 174, "q": "Food that isn't cooked is", "o": ["raw", "boiled", "fried", "roasted"]}, {"n": 175, "q": "Most jobs need applicants to have certain _____", "o": ["qualifications", "promotion", "to certificating", "career ladder"]}, {"n": 176, "q": "To stop working in your early sixties _____", "o": ["retire", "apply", "resign", "go away"]}, {"n": 177, "q": "If you get on well with somebody you might become _____", "o": ["friends", "single", "enemies", "opponent"]}, {"n": 178, "q": "People you go to school with are your _____", "o": ["classmates", "colleagues", "opponents", "employer"]}, {"n": 179, "q": "The time of day when there is a lot of traffic _____", "o": ["rush hour", "full hour", "busy hour", "limit hour"]}, {"n": 180, "q": "Tennis is played on a tennis _____", "o": ["court", "pitch", "pool", "place"]}, {"n": 181, "q": "If you _____ me, I would have been in serious trouble", "o": ["hadn't helped", "haven't helped", "wouldn't help", "didn't help"]}, {"n": 182, "q": "We don't have _____ shops in our village", "o": ["any", "no", "none", "much"]}, {"n": 183, "q": "Mountain View, _____ Steve Jobs grew up, is in California", "o": ["where", "hat", "which", "who"]}, {"n": 184, "q": "That's the girl _____ mobile was stolen at school", "o": ["whose", "which", "that", "where"]}, {"n": 185, "q": "Facebook, _____ was created in 2004, is popular around the world", "o": ["which", "who", "whom", "where"]}, {"n": 186, "q": "The film, _____ was directed by Peter Jackson, was nominated for an Oscar", "o": ["which", "what", "who"]}, {"n": 187, "q": "If I _____ you, I would look for a better-paid job", "o": ["were", "am", "be", "would be"]}, {"n": 188, "q": "They _____ be French. They're speaking German", "o": ["can't", "ought to", "should", "may"]}, {"n": 189, "q": "Hello, you must _____ Tania, the new receptionist", "o": ["be", "been", "to be", "have been"]}, {"n": 190, "q": "Find the missing word. A written legal document about your job", "o": ["contract", "certificate", "assignment", "applicants"]}, {"n": 191, "q": "Find the missing word. If you work for yourself, you are _____", "o": ["self-employed", "unemployed", "non-worker", "trainee"]}, {"n": 192, "q": "Find the missing word. If a job only requires a few hours' work each day, it is _____", "o": ["part-time", "full-time", "permanent", "retire"]}, {"n": 193, "q": "The past tense of lose", "o": ["lost", "losed", "loseed", "loosen"]}, {"n": 194, "q": "The place where you swim", "o": ["swimming pool", "court", "pitch", "golf course"]}, {"n": 195, "q": "People who watch a sport", "o": ["spectators", "players", "teams", "referees"]}, {"n": 196, "q": "Sportspeople have to do this every day", "o": ["train", "get injured", "lose", "control"]}, {"n": 197, "q": "You _____ yoga, tai chi and aerobics", "o": ["do", "go", "play", "train"]}, {"n": 198, "q": "The opposite of mean", "o": ["generous", "extrovert", "ambitious", "kind"]}, {"n": 199, "q": "The opposite of clever", "o": ["stupid", "independent", "hardworking", "spoilt"]}, {"n": 200, "q": "The best player _____ four goals", "o": ["scored", "lose", "played", "get"]}, {"n": 201, "q": "A person who controls the game in some sports", "o": ["referee", "coach", "instructor", "tutor"]}, {"n": 202, "q": "Anna's in the kitchen. She _____ dinner", "o": ["'s cooking", "cooks", "will cook", "cooked"]}, {"n": 203, "q": "Beetroot and cabbage are types of _____", "o": ["vegetables", "meat", "fruit", "foods"]}, {"n": 204, "q": "We had _____ chicken and vegetables for dinner last night", "o": ["grilled", "grill", "grills", "grilling"]}, {"n": 205, "q": "My parents _____ in China", "o": ["were born", "are born", "was born", "were borning"]}, {"n": 206, "q": "Which word has a different sound?", "o": ["lane", "tram", "van", "ban"]}, {"n": 207, "q": "Which word has a different sound?", "o": ["prawn", "salmon", "crab", "bank"]}, {"n": 208, "q": "I _____ my wallet when I was on holiday last year", "o": ["lost", "'ve lost", "'ve been losing", "losing"]}, {"n": 209, "q": "I _____ to eat fresh vegetables – I don't like frozen", "o": ["prefer", "'m preferring", "prefers", "has preferred"]}, {"n": 210, "q": "Today most people _____ on junk food", "o": ["are cutting down", "is cutting down", "cuts down", "cuts downing"]}, {"n": 211, "q": "Could I _____ £10 until tomorrow, please?", "o": ["borrow", "lend", "give", "take"]}, {"n": 212, "q": "Money which a bank lends you", "o": ["Loan", "Lend", "Borrow", "Send"]}, {"n": 213, "q": "He _____ a lot of money when his grandfather died", "o": ["inherited", "been inheriting", "'s inherited", "have inherites"]}, {"n": 214, "q": "My parents have just finished paying the _____ on their house", "o": ["mortgage", "salary", "bill", "inherit"]}, {"n": 215, "q": "That's _____ fantastic dress. Where did you get it?", "o": ["a", "the", "— (no article)", "an"]}, {"n": 216, "q": "He was late because of the road _____", "o": ["works", "street", "traffic", "jam"]}, {"n": 217, "q": "When was the last time you felt _____ watching a film?", "o": ["Bored", "Bore", "Boring", "Bare"]}, {"n": 218, "q": "I'd love to _____ ride a horse", "o": ["be able to", "be possible to", "can", "to can"]}, {"n": 219, "q": "I _____ play a lot of cricket when I lived in England", "o": ["used to", "usually", "use to", "usually use"]}, {"n": 220, "q": "I _____ I had told you the truth (yesterday)", "o": ["wish", "wished", "could", "would"]}, {"n": 221, "q": "It's my sister's birthday today and she _____ a party", "o": ["'s having", "Has", "Having", "Have has"]}, {"n": 222, "q": "We _____ round to her house at eight o'clock this evening", "o": ["Are going", "Go", "Going", "Have were going"]}, {"n": 223, "q": "She _____ her birthday, but this one is special because she's thirty!", "o": ["Doesn't usually celebrate", "Isn't usually celebrating", "Usually not celebrate", "Used to celebrate"]}, {"n": 224, "q": "How long _____ here in Seville?", "o": ["Have you lived", "Did you live", "Do you live", "Had you live"]}, {"n": 225, "q": "It's so _____ when you fall over in public!", "o": ["embarrassing", "embarrassed", "embarassing", "embarssement"]}, {"n": 226, "q": "We managed to get a _____ to buy a new car", "o": ["loan", "cheque", "mortgage", "bill"]}, {"n": 227, "q": "My brother borrowed £10 _____ me last month", "o": ["from", "on", "by", "in"]}, {"n": 228, "q": "It isn't a good idea to get _____ debt", "o": ["into", "for", "on", "of"]}, {"n": 229, "q": "I get very _____ in winter when it's cold and dark", "o": ["depressed", "depressing", "depress", "to depress"]}, {"n": 230, "q": "My new phone has a _____ mode", "o": ["silent", "text", "dial", "divide"]}, {"n": 231, "q": "The opposite of pass an exam", "o": ["Fail", "Revise", "Term", "Boarding"]}, {"n": 232, "q": "School is for children between 11 and 18", "o": ["Secondary", "Primary", "Elementary"]}, {"n": 233, "q": "Cooked in very hot water", "o": ["Boiled", "Grill", "Steam", "Fried"]}, {"n": 234, "q": "A healthy way to cook vegetables is to \"_____\" them", "o": ["Steam", "Fried", "Steaming", "Grill"]}, {"n": 235, "q": "If you like being with people, you are _____", "o": ["Sociable", "Aggressive", "Reliable", "Calm"]}, {"n": 236, "q": "The colloquial word for friends is", "o": ["Mate", "Partner", "Classmate", "Groupmate"]}, {"n": 237, "q": "If you're not in a relationship, you are _____", "o": ["Single", "Only", "Loneliness", "Singularity"]}, {"n": 238, "q": "Before getting married, people usually get _____", "o": ["Engaged", "Marry", "Sorry", "Partner"]}, {"n": 239, "q": "Similar to a bus but it goes between cities", "o": ["Coach", "Couch", "Trolleybus", "Lorry"]}, {"n": 240, "q": "I can't stand _____ (hear) celebrities complain about paparazzi", "o": ["Hearing", "To hear", "Heard", "To hearing"]}, {"n": 241, "q": "She can type without looking at the _____", "o": ["Keyboard", "Search", "Delete", "Download"]}, {"n": 242, "q": "I don't know the _____ of my name", "o": ["meaning", "sign", "feature", "type"]}, {"n": 243, "q": "My daughter hates _____ alone", "o": ["playing", "played", "plays", "play"]}, {"n": 244, "q": "A: It's a secret. B: I _____ anyone. I promise", "o": ["won't tell", "tells", "told", "say"]}, {"n": 245, "q": "The cars are parked _____ the road", "o": ["along", "through", "over", "with"]}, {"n": 246, "q": "_____ is an animal with a long neck", "o": ["giraffe", "wolf", "tiger", "monkey"]}, {"n": 247, "q": "For more information, please visit our website _____ details are available", "o": ["where", "who", "whom", "which"]}, {"n": 248, "q": "She couldn't remember _____ she put her keys", "o": ["where", "how", "what", "when"]}, {"n": 249, "q": "My friends _____ me 'Chip'", "o": ["call", "find", "ask", "identify"]}, {"n": 250, "q": "We like _____ lunch in the garden", "o": ["having", "has", "to having", "had"]}, {"n": 251, "q": "Fred is ill today. He _____ to school", "o": ["won't go", "don't go", "aren't going", "went"]}, {"n": 252, "q": "I think that good _____ is above wealth", "o": ["health", "salary", "job", "trip"]}, {"n": 253, "q": "If I were an animal, I _____ be a tiger", "o": ["would", "had", "will", "have"]}, {"n": 254, "q": "You don't have to buy books. You can go to the library and _____ books for a specified amount of time", "o": ["borrow", "mediate", "search", "shop"]}, {"n": 255, "q": "The teacher asked, \"_____ did you come up with that idea?\"", "o": ["How", "When", "What", "Where"]}, {"n": 256, "q": "If we _____ our homework, our teacher will be happy", "o": ["do", "doesn't do", "wouldn't do", "didn't do"]}, {"n": 257, "q": "A place where students can read and borrow books", "o": ["Library", "classroom", "hall", "canteen"]}, {"n": 258, "q": "Anny: _____ do you get to college? Bob: On foot", "o": ["How", "When", "What", "Where"]}, {"n": 259, "q": "They usually _____ a holiday at a travel agent's", "o": ["book", "sell", "fill in", "put in"]}, {"n": 260, "q": "Hannah doesn't work for anybody – she is _____", "o": ["self-employed", "optimist", "government worker", "guest"]}, {"n": 261, "q": "She is always complaining about her _____. She is often ill", "o": ["sickness", "happiness", "success", "luck"]}, {"n": 262, "q": "If I _____ you, I wouldn't tell anybody about this", "o": ["were", "am", "will be", "had been"]}, {"n": 263, "q": "A person who works at a library is called a _____", "o": ["librarian", "book keeper", "shop owner", "mortician"]}, {"n": 264, "q": "I don't understand _____ you're saying. Can you explain it again?", "o": ["what", "why", "when", "where"]}, {"n": 265, "q": "'I learn English in my free time.'", "o": ["When do you learn English?", "Why do you learn English?", "Who do you learn English with?", "How well do you know English?"]}, {"n": 266, "q": "Find out the odd word", "o": ["study", "journey", "voyage", "trip"]}, {"n": 267, "q": "I don't like working every day. I want a _____ job", "o": ["part time", "full time", "extra", "low-paid"]}, {"n": 268, "q": "A babysitter looks _____ the children when their mother is at work", "o": ["after", "out", "into", "before"]}, {"n": 269, "q": "People prepare turkey and puddings on that day", "o": ["Thanksgiving day", "Women's day", "Independence Day", "Valentine's day"]}, {"n": 270, "q": "It's late. I _____ go now", "o": ["must", "had to", "has to", "would"]}, {"n": 271, "q": "Sam: _____ did you buy for your sister's birthday? Alex: A book she wanted", "o": ["What", "When", "How", "Where"]}, {"n": 272, "q": "He is sleepy. He _____ drink a coffee", "o": ["Should", "Cry", "Can't be", "Hadn't to"]}, {"n": 273, "q": "Choose the right variant", "o": ["Paris is the most beautiful city in Europe", "Paris is the tallest city in Europe", "Paris is the more beautiful city in Europe", "Paris is the most beautifully city in Europe"]}, {"n": 274, "q": "My sister thinks she's _____ than me, but I don't agree!", "o": ["More intelligent", "Intelligent", "An intelligent", "Not intelligent"]}, {"n": 275, "q": "Your aunt's and uncle's children are _____", "o": ["cousins", "nephews", "nieces", "twins"]}, {"n": 276, "q": "I think it _____ rain", "o": ["is going to", "to go", "goes to", "have been going"]}, {"n": 277, "q": "You _____ lose a bit of weight. You're getting fatter", "o": ["should", "could to", "may to", "shouldn't"]}, {"n": 278, "q": "He fell _____ and hurt his leg", "o": ["down", "up", "on", "in"]}, {"n": 279, "q": "Holiday which is celebrated on the 22nd of March", "o": ["Nauryz", "Women's day", "Independence Day", "Easter day"]}, {"n": 280, "q": "Choose the right word to form a collocation: private _____", "o": ["school", "goal", "education", "language"]}, {"n": 281, "q": "Give the form of male 'niece'", "o": ["nephew", "grandson", "stepfather", "uncle"]}, {"n": 282, "q": "Hurry up! We are going _____ late", "o": ["to be", "been", "being to", "are"]}, {"n": 283, "q": "You _____ play computer games till midnight", "o": ["shouldn't", "ought to", "must", "should to"]}, {"n": 284, "q": "_____ is very bad for our health", "o": ["fast food", "dairy products", "porridge", "fish"]}, {"n": 285, "q": "Sue _____ to live in Italy, it's her dream", "o": ["would like", "doesn't", "want", "would to like"]}, {"n": 286, "q": "Have you _____ been to a Zara store?", "o": ["ever", "already", "just", "sometimes"]}, {"n": 287, "q": "What are the advantages of regular exercise?", "o": ["It can improve cardiovascular health, increase energy levels, and enhance mood", "It can lead to a sedentary lifestyle", "It may have negative effects on mental health", "It discourages social interactions"]}, {"n": 288, "q": "_____ can lead to a more balanced and healthy lifestyle", "o": ["Regular exercise", "Watching TV for hours", "Skipping meals regularly", "Excessive caffeine intake"]}, {"n": 289, "q": "You can turn the radio off. I _____ to it", "o": ["am not listening", "am listening", "is not listening", "doesn't listen"]}, {"n": 290, "q": "Find out the odd word", "o": ["books", "TV shows", "cartoons", "channels"]}, {"n": 291, "q": "I usually _____ formal clothes at work", "o": ["wear", "try on", "put off", "take out"]}, {"n": 292, "q": "I love all kinds of _____ like milk, yoghurt, kefir and cheese", "o": ["dairy products", "fast food", "vegetables", "meat products"]}, {"n": 293, "q": "I _____ to work as a teacher. It's a stressful job", "o": ["wouldn't like", "wants", "would to like", "doesn't"]}, {"n": 294, "q": "Choose the word with general meaning:", "o": ["jewelry", "earrings", "necklace", "ring"]}, {"n": 295, "q": "In this photo my sister _____ a white dress", "o": ["is wearing", "wearing", "wear", "are wearing"]}, {"n": 296, "q": "I really think a lot of our programmes are _____", "o": ["entertaining", "tasty", "patient", "heavy"]}, {"n": 297, "q": "When it's cold I _____ my leather coat", "o": ["put on", "take after", "give up", "get on"]}, {"n": 298, "q": "Your father's not very fit. He doesn't do _____ exercise", "o": ["enough", "not enough", "many", "too many"]}, {"n": 299, "q": "_____ is the Queen's official residence", "o": ["Buckingham Palace", "Big Ben", "London eye", "Tower bridge"]}, {"n": 300, "q": "We have got new computer software in our office. I haven't learnt how _____ it yet", "o": ["to use", "to live", "to get", "to tell"]}];
+const L="ABCD";
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{const v=localStorage.getItem('engt_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('engt_'+k,JSON.stringify(v))}catch(e){}}};
+let S=null,tick=null;
+let cfg=Object.assign({count:30,mode:'exam',timer:true,minutes:30},store.get('cfg',{}));
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmtQ=s=>esc(s).replace(/_{2,}/g,'<span style="letter-spacing:1px">_____</span>');
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function mistakes(){return store.get('mist',[])}
+function setMist(m){store.set('mist',m);updMc()}
+function updMc(){const n=mistakes().length;$('#mc').textContent=n?'('+n+')':''}
+function grade(p){if(p>=90)return['Отлично','var(--ok)'];if(p>=75)return['Хорошо','var(--acc)'];if(p>=50)return['Удовлетворительно','var(--warn)'];return['Не сдано','var(--bad)']}
+function tabs(v){document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.v===v||(v==='quiz'||v==='res')&&t.dataset.v==='home'))}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{if(S&&!S.done&&!confirm('Прервать текущую попытку?'))return;stop();S=null;go(t.dataset.v)});
+function stop(){clearInterval(tick);tick=null}
+function go(v){tabs(v);({home,list,mist,quiz,res})[v]();window.scrollTo(0,0)}
+
+function home(){
+  $('#view').innerHTML=`<div class="card">
+   <h2 style="margin:0 0 6px">Новая попытка</h2>
+   <p class="mute" style="margin:0 0 14px">Всего ${Q.length} вопросов. Каждый раз берутся случайные вопросы, варианты ответов перемешиваются.</p>
+   <div class="row" style="margin-bottom:10px"><span>Режим:</span>
+    <select id="mode"><option value="exam">Экзамен — ответы в конце</option><option value="train">Тренировка — ответ сразу</option></select></div>
+   <div class="row" style="margin-bottom:10px"><span>Вопросов:</span>
+    <select id="cnt">${[10,20,30,50,100,150].map(n=>`<option ${n==cfg.count?'selected':''}>${n}</option>`).join('')}</select></div>
+   <label class="opt"><input type="checkbox" id="tm" ${cfg.timer?'checked':''}> Таймер <select id="mins" style="padding:4px 6px">${[10,15,20,30,45,60].map(n=>`<option ${n==cfg.minutes?'selected':''}>${n}</option>`).join('')}</select> мин</label>
+   <div class="row" style="margin-top:16px"><button class="btn" id="start">Начать</button>
+   ${mistakes().length?`<button class="btn sec" id="startM">Прорешать ошибки (${mistakes().length})</button>`:''}</div>
+  </div>
+  <div class="card mute">Клавиши: <b>1–4</b> или <b>A–D</b> выбирают ответ, <b>←</b> <b>→</b> листают вопросы. Прогресс по ошибкам хранится в этом браузере.</div>`;
+  $('#mode').value=cfg.mode;
+  const save=()=>{cfg={count:+$('#cnt').value,mode:$('#mode').value,timer:$('#tm').checked,minutes:+$('#mins').value};store.set('cfg',cfg)};
+  ['#mode','#cnt','#tm','#mins'].forEach(s=>$(s).onchange=save);
+  $('#start').onclick=()=>{save();begin(shuffle(Q).slice(0,cfg.count))};
+  if($('#startM'))$('#startM').onclick=()=>{save();const m=new Set(mistakes());begin(shuffle(Q.filter(x=>m.has(x.n))),'train')};
+}
+function begin(items,forceMode){
+  const mode=forceMode||cfg.mode;
+  S={mode,items:items.map(x=>{const ord=shuffle([0,1,2,3].slice(0,x.o.length));return{n:x.n,q:x.q,o:ord.map(i=>x.o[i]),c:ord.indexOf(0)}}),ans:{},i:0,done:false,
+     end:cfg.timer&&mode==='exam'?Date.now()+cfg.minutes*60000:(cfg.timer?Date.now()+cfg.minutes*60000:null)};
+  stop();if(S.end)tick=setInterval(drawTimer,1000);
+  go('quiz');
+}
+function drawTimer(){const el=$('#timer');if(!S||!S.end)return;const left=Math.max(0,S.end-Date.now());
+  if(el){const m=Math.floor(left/60000),s=Math.floor(left/1000)%60;el.textContent=m+':'+String(s).padStart(2,'0');el.classList.toggle('low',left<300000)}
+  if(left<=0){stop();finish(true)}}
+function quiz(){
+  const it=S.items[S.i],n=S.items.length,a=S.ans[S.i],shown=S.mode==='train'&&a!=null;
+  const answered=Object.keys(S.ans).length;
+  $('#view').innerHTML=`<div class="card">
+   <div class="top"><span>${S.mode==='exam'?'Экзамен':'Тренировка'} · ${S.i+1} / ${n}</span><span class="timer" id="timer">${S.end?'':'∞'}</span></div>
+   <div class="bar"><i style="width:${answered/n*100}%"></i></div>
+   <div class="qn">Вопрос №${it.n}</div>
+   <p class="qt">${fmtQ(it.q)}</p>
+   <div id="opts">${it.o.map((o,k)=>{let c='';if(shown){if(k===it.c)c='ok';else if(k===a)c='bad'}else if(k===a)c='sel';return`<button class="ans ${c}" data-k="${k}"><b>${L[k]}</b><span>${esc(o)}</span></button>`}).join('')}</div>
+   ${shown?`<p class="fb" style="color:${a===it.c?'var(--ok)':'var(--bad)'}">${a===it.c?'Верно!':'Неверно. Правильно: '+esc(it.o[it.c])}</p>`:''}
+   <div class="nav"><button class="btn ghost" id="prev" ${S.i?'':'disabled'}>← Назад</button>
+   ${S.i<n-1?`<button class="btn" id="next">Далее →</button>`:`<button class="btn" id="fin">Завершить</button>`}</div>
+   <div class="grid">${S.items.map((x,k)=>{let c=k===S.i?'cur ':'';if(S.ans[k]!=null)c+=S.mode==='train'?(S.ans[k]===x.c?'g-ok':'g-bad'):'done';return`<button class="${c}" data-g="${k}">${k+1}</button>`}).join('')}</div>
+   <div class="row sp" style="margin-top:14px"><span class="mute">Отвечено: ${answered} из ${n}</span><button class="btn ghost" id="fin2" style="padding:8px 12px;font-size:14px">Завершить</button></div>
+  </div>`;
+  drawTimer();
+  document.querySelectorAll('.ans').forEach(b=>b.onclick=()=>pick(+b.dataset.k));
+  document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{S.i=+b.dataset.g;quiz()});
+  $('#prev').onclick=()=>{S.i--;quiz()};
+  if($('#next'))$('#next').onclick=()=>{S.i++;quiz()};
+  const f=()=>{const left=n-Object.keys(S.ans).length;if(left&&!confirm('Без ответа: '+left+'. Завершить?'))return;finish()};
+  if($('#fin'))$('#fin').onclick=f;$('#fin2').onclick=f;
+}
+function pick(k){
+  if(S.mode==='train'&&S.ans[S.i]!=null)return;
+  S.ans[S.i]=k;
+  if(S.mode==='exam'&&S.i<S.items.length-1){quiz();setTimeout(()=>{if(S&&!S.done&&S.ans[S.i]===k){S.i++;quiz()}},250)}else quiz();
+}
+function finish(timeout){
+  stop();S.done=true;S.timeout=!!timeout;
+  const m=new Set(mistakes());
+  S.items.forEach((x,k)=>{if(S.ans[k]===x.c)m.delete(x.n);else m.add(x.n)});
+  setMist([...m]);
+  go('res');
+}
+function res(){
+  const n=S.items.length,ok=S.items.filter((x,k)=>S.ans[k]===x.c).length,p=Math.round(ok/n*100),[g,col]=grade(p);
+  const wrong=S.items.map((x,k)=>({x,k})).filter(({x,k})=>S.ans[k]!==x.c);
+  $('#view').innerHTML=`<div class="card" style="text-align:center">
+   ${S.timeout?'<p class="mute" style="margin:0">Время вышло</p>':''}
+   <div class="big">${ok} / ${n}</div>
+   <span class="grade" style="background:${col};color:#fff">${p}% · ${g}</span>
+   <div class="row" style="justify-content:center;margin-top:18px">
+    <button class="btn" id="again">Новая попытка</button>
+    ${wrong.length?`<button class="btn sec" id="redo">Повторить ошибки (${wrong.length})</button>`:''}
+   </div></div>
+   ${wrong.length?`<div class="card"><h3 style="margin:0 0 6px">Разбор ошибок</h3>${wrong.map(({x,k})=>`<div class="rv"><div class="qn">№${x.n}</div><div>${fmtQ(x.q)}</div>
+   <div class="a">${S.ans[k]!=null?`<span class="badt">${esc(x.o[S.ans[k]])}</span> → `:'<span class="mute">нет ответа</span> → '}<span class="okt">${esc(x.o[x.c])}</span></div></div>`).join('')}</div>`:'<div class="card" style="text-align:center">Без ошибок 🎉</div>'}`;
+  $('#again').onclick=()=>{S=null;go('home')};
+  if($('#redo'))$('#redo').onclick=()=>begin(shuffle(wrong.map(({x})=>Q.find(q=>q.n===x.n))),'train');
+}
+function list(){
+  let hid=store.get('hid',false);
+  $('#view').innerHTML=`<div class="card"><input class="search" id="s" placeholder="Поиск по вопросу или ответу…">
+   <label class="opt"><input type="checkbox" id="h" ${hid?'checked':''}> Скрыть ответы (открываются по клику)</label>
+   <div id="lst"></div></div>`;
+  const draw=()=>{const t=$('#s').value.trim().toLowerCase();
+    const r=Q.filter(x=>!t||(x.n+' '+x.q+' '+x.o.join(' ')).toLowerCase().includes(t));
+    $('#lst').innerHTML=(r.length?'':'<p class="mute">Ничего не найдено</p>')+r.map(x=>`<div class="li"><div class="qn">№${x.n}</div><div class="q">${fmtQ(x.q)}</div>
+     <div class="r ${hid?'hid':''}">✓ ${esc(x.o[0])}</div><div class="o">Другие варианты: ${x.o.slice(1).map(esc).join(' · ')}</div></div>`).join('');
+    document.querySelectorAll('.r.hid').forEach(e=>e.onclick=()=>e.classList.remove('hid'))};
+  $('#s').oninput=draw;$('#h').onchange=()=>{hid=$('#h').checked;store.set('hid',hid);draw()};draw();
+}
+function mist(){
+  const m=new Set(mistakes()),r=Q.filter(x=>m.has(x.n));
+  $('#view').innerHTML=`<div class="card">${r.length?`<div class="row sp" style="margin-bottom:8px"><b>Ошибок: ${r.length}</b>
+   <div class="row"><button class="btn" id="go">Прорешать</button><button class="btn ghost" id="clr">Очистить</button></div></div>
+   <p class="mute" style="margin:0 0 6px">Вопрос пропадает из списка, когда на него ответишь правильно.</p>
+   ${r.map(x=>`<div class="li"><div class="qn">№${x.n}</div><div class="q">${fmtQ(x.q)}</div><div class="r">✓ ${esc(x.o[0])}</div></div>`).join('')}`
+   :'<p class="mute" style="margin:0">Ошибок пока нет. Они появятся здесь после попытки.</p>'}</div>`;
+  if(r.length){$('#go').onclick=()=>begin(shuffle(r),'train');$('#clr').onclick=()=>{if(confirm('Очистить список ошибок?')){setMist([]);mist()}}}
+}
+document.addEventListener('keydown',e=>{
+  if(!S||S.done||!$('#opts')||e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;
+  const k=e.key.toUpperCase();let i='1234'.indexOf(k);if(i<0)i=L.indexOf(k);
+  if(i>=0&&i<S.items[S.i].o.length){pick(i);return}
+  if(e.key==='ArrowRight'&&S.i<S.items.length-1){S.i++;quiz()}
+  if(e.key==='ArrowLeft'&&S.i>0){S.i--;quiz()}
+});
+const th=store.get('theme',null);if(th)document.documentElement.classList.add(th);
+$('#themeBtn').onclick=()=>{const d=document.documentElement,isDark=d.classList.contains('dark')||(!d.classList.contains('light')&&matchMedia('(prefers-color-scheme: dark)').matches);
+  d.classList.remove('dark','light');const t=isDark?'light':'dark';d.classList.add(t);store.set('theme',t)};
+window.addEventListener('beforeunload',e=>{if(S&&!S.done&&Object.keys(S.ans).length){e.preventDefault();e.returnValue=''}});
+updMc();go('home');
+</script>
+</body>
+</html>
